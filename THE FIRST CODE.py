@@ -1,0 +1,3 @@
+#First Code
+
+print("Sparta")
