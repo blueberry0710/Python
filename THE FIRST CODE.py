@@ -1,3 +1,0 @@
-#First Code
-
-print("Sparta")
