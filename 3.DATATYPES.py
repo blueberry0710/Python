@@ -3,28 +3,28 @@
 
 d=11
 print(d)
-type(d)
+print(type(d))
 
 #float
 
 d=11.11
 print(d)
-type(d)
+print(type(d))
 
 #complex
 
 d=11+7j
 print(d)
-type(d)
+print(type(d))
 
 #string
 
 d="Dhruv"
 print(d)
-type(d)
+print(type(d))
 
 #boolean
 
 d=True
 print(d)
-type(d)
+print(type(d))
