@@ -24,3 +24,9 @@ type(msd)
 msd="MSD"
 print("The value of this string datatype is ",msd)
 type(msd)
+
+#complex
+
+msd=7+10j
+print("The value of this complex datatype is ",msd)
+type(msd)
