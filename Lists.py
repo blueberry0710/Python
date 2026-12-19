@@ -5,6 +5,7 @@
 l1=[7,10.10,"We are the spartans","Dhruv",10+3j]
 print(l1[3])
 print(l1[2:5])
+print(l1[ :3])
 print(l1[-1])
 l1[0]=10
 print(l1[0])
