@@ -11,3 +11,7 @@ print(age)
 
 age = 17
 print(age)
+# Variable names cannot start with numbers
+# For variable names we won't be changing we write them in block capital letters
+PI = 3.14
+print(PI)
