@@ -1,4 +1,5 @@
-"""Python supports 7 arithmetic operators to perform basic and advanced mathematical calculations"""
+"""Python supports 7 arithmetic operators to perform basic and advanced mathematical calculations
+It follows BODMAS rule"""
 
 m = 7
 s = 10
