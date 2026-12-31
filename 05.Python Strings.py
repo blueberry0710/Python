@@ -9,3 +9,10 @@ String_add = "Learning" + " python"
 
 print(example)
 print(String_add)
+
+"""To convert a string --> str()"""
+
+op = 7
+string_conversion = str(op)
+add_string = example + string_conversion
+print(add_string)
