@@ -2,3 +2,6 @@
 
 age = 20
 print(f"My age is {age}")
+
+details = f"I am Dhruv and my age is {age}"
+print(details)
